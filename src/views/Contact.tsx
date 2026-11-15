@@ -155,7 +155,7 @@ export default function Contact() {
                   <div className="contact-success-rule" />
                   <h2 className="contact-success-heading">Message Received</h2>
                   <p className="contact-success-body">
-                    We will be in touch within one business day.
+                    We will be in touch shortly.
                   </p>
                 </motion.div>
               ) : (

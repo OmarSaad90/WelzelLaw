@@ -248,7 +248,7 @@ export default function Footer() {
                   Message Received
                 </p>
                 <p style={{ ...contactTextStyle, color: 'oklch(0.88 0.040 192)' }}>
-                  We will be in touch within one business day.
+                  We will be in touch shortly.
                 </p>
               </motion.div>
             ) : (
