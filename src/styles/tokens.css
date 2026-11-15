@@ -91,12 +91,13 @@
   --color-accent-light:  var(--color-gold-100);
   --color-accent-text:   var(--color-gold-700);
 
-  /* Brand mark — exact gold from the Key Step Legal logo artwork (#E6C65C).
-     Yellower than --color-accent; used for the logo on dark backgrounds. */
-  --color-logo-gold:     oklch(0.834 0.130 92.6);
-  /* Deeper tone of the same gold (#B08418, 3.4:1 on white) for the logo on
-     light backgrounds, where the artwork gold washes out (1.7:1). */
-  --color-logo-gold-deep: oklch(0.64 0.125 84);
+  /* Brand mark — exact gold from the Key Step Legal logo artwork (#FFC857,
+     Key_Step_Legal_Logo_Yellow.svg). Yellower than --color-accent; used for
+     the logo on dark backgrounds. */
+  --color-logo-gold:     oklch(0.861 0.142 82.7);
+  /* Deeper tone of the same gold (#C79521, 2.7:1 on white) for the logo on
+     light backgrounds, where the artwork gold washes out (1.5:1). */
+  --color-logo-gold-deep: oklch(0.70 0.135 83);
 
   /* Feedback — form send failures. Muted brick red, AA on white. */
   --color-error:         oklch(0.50 0.160 27);

@@ -35,9 +35,9 @@ function StairsMark({ height, fill }: { height: number; fill: string }) {
 }
 
 /**
- * Key Step Legal lockup: gold stairs mark + "Key Step / LEGAL" wordmark.
- * The wordmark is live text in the site fonts (Spectral + Manrope) at the
- * client's request, rather than the Bitter/Raleway in the supplied artwork.
+ * Key Step Legal lockup: gold stairs mark + "Key Step / Legal" wordmark.
+ * The wordmark is live text in the site display font (Spectral) at the
+ * client's request, rather than the Bitter in the supplied artwork.
  */
 export default function Logo({ variant = 'light', height = 38, style, className }: LogoProps) {
   const COLORS = {
@@ -56,32 +56,25 @@ export default function Logo({ variant = 'light', height = 38, style, className 
       style={{ display: 'inline-flex', alignItems: 'center', gap: height * 0.32, height, ...style }}
     >
       <StairsMark height={height * 0.86} fill={markColor} />
+      {/* Two stacked serif lines, centred, as in Key_Step_Legal_Logo_Yellow.svg.
+          Sized so cap-top-to-baseline of the pair spans the height of the stairs mark. */}
       <span
         aria-hidden="true"
-        style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', color: wordmarkColor }}
-      >
-        <span style={{
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          color: wordmarkColor,
           fontFamily: 'var(--font-display)',
-          fontWeight: 500,
-          fontSize: height * 0.62,
-          lineHeight: 1,
+          fontWeight: 400,
+          fontSize: height * 0.56,
+          lineHeight: 0.9,
           letterSpacing: '0.01em',
           whiteSpace: 'nowrap',
-        }}>
-          Key Step
-        </span>
-        <span style={{
-          fontFamily: 'var(--font-body)',
-          fontWeight: 400,
-          fontSize: height * 0.27,
-          lineHeight: 1,
-          letterSpacing: '0.42em',
-          marginTop: height * 0.08,
-          // letter-spacing trails the last glyph; pull it back so LEGAL centres under Key Step
-          marginRight: '-0.42em',
-        }}>
-          LEGAL
-        </span>
+        }}
+      >
+        <span>Key Step</span>
+        <span>Legal</span>
       </span>
     </span>
   )
