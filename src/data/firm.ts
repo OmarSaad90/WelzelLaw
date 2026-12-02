@@ -26,7 +26,7 @@ export const FIRM = {
 
   social: {
     linkedin: 'https://www.linkedin.com/company/key-step-legal-professional-corporation',
-    instagram: 'https://www.instagram.com/keysteplegal/',
+    instagram: 'https://www.instagram.com/fernanda.welzel/',
   },
 } as const
 
