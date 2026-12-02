@@ -106,7 +106,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Learn what a Fractional General Counsel does and whether your Ontario business needs one. Expert guide from Key Step Legal — boutique corporate law firm in Kitchener.',
     category: 'Fractional GC',
-    publishedDate: '2025-01-10',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'do-i-need-a-general-counsel',
@@ -114,7 +114,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Not sure if your Ontario business needs a General Counsel? Seven clear signs your company is ready for in-house legal leadership — without the full-time hire.',
     category: 'Fractional GC',
-    publishedDate: '2025-01-20',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'contracts-every-canadian-smb-should-have',
@@ -122,7 +122,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Essential contracts for Canadian small businesses: NDAs, employment agreements, service contracts, and shareholder agreements. Protect your Ontario business with the right legal foundation.',
     category: 'Business Law',
-    publishedDate: '2025-02-03',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'corporate-governance-basics-canadian-businesses',
@@ -130,7 +130,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Corporate governance basics for Ontario companies. Shareholder agreements, director duties, minute books, and compliance essentials every Canadian business owner should know.',
     category: 'Business Law',
-    publishedDate: '2025-02-14',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'incorporate-or-sole-proprietorship-ontario',
@@ -138,7 +138,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Incorporate or stay a sole proprietor? Compare tax implications, liability protection, and when to make the switch for your Ontario business. Key Step Legal explains.',
     category: 'Incorporation',
-    publishedDate: '2025-02-28',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'federal-vs-provincial-incorporation-ontario',
@@ -146,7 +146,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Should you incorporate federally (CBCA) or provincially (OBCA) in Ontario? Compare costs, name protection, flexibility, and the right choice for your business.',
     category: 'Incorporation',
-    publishedDate: '2025-03-10',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'convert-sole-proprietorship-to-corporation-ontario',
@@ -154,7 +154,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Step-by-step guide to converting your Ontario sole proprietorship to a corporation. Timing, process, legal requirements, and tax considerations explained.',
     category: 'Incorporation',
-    publishedDate: '2025-03-24',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'when-to-register-for-hst-ontario',
@@ -162,7 +162,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'When must your Ontario business register for HST? Learn the $30,000 threshold, voluntary registration benefits, and the consequences of registering late.',
     category: 'Incorporation',
-    publishedDate: '2025-04-07',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'how-incorporation-protects-personal-assets',
@@ -170,7 +170,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Understand how incorporating your business in Ontario creates a legal shield for personal assets. Key protections, real limitations, and what directors need to know.',
     category: 'Incorporation',
-    publishedDate: '2025-04-18',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'obligations-hiring-first-employee-ontario',
@@ -178,7 +178,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Everything Ontario employers need before hiring: employment contracts, source deductions, WSIB registration, ESA compliance, and common first-hire legal mistakes.',
     category: 'Business Law',
-    publishedDate: '2025-05-02',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'entering-canadian-medical-device-market',
@@ -186,7 +186,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Subsidiary, distributor, or sales agent? How foreign medical device manufacturers should structure Canadian market entry, MDEL and importer roles, and liability allocation.',
     category: 'Healthcare',
-    publishedDate: '2026-11-12',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'how-medical-devices-are-sold-in-canada',
@@ -194,7 +194,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'How Canadian hospitals buy medical devices: provincial tenders, group purchasing organizations, and which provinces to prioritize when entering the market.',
     category: 'Healthcare',
-    publishedDate: '2026-11-12',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'personal-health-information-privacy-law-canada',
@@ -202,7 +202,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'PIPEDA, PHIPA, and provincial data residency rules: which Canadian privacy laws apply to medical device and healthcare companies handling patient data.',
     category: 'Healthcare',
-    publishedDate: '2026-11-12',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'closing-costs-ontario',
@@ -210,7 +210,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Complete breakdown of Ontario closing costs: land transfer tax, legal fees, title insurance, adjustments, and more. Know exactly what to budget before closing day.',
     category: 'Real Estate',
-    publishedDate: '2025-05-15',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'land-transfer-tax-ontario',
@@ -218,7 +218,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Ontario land transfer tax rates, Toronto municipal tax, first-time buyer rebates, and a complete calculation guide for every price range. Key Step Legal real estate.',
     category: 'Real Estate',
-    publishedDate: '2025-06-01',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'title-insurance-ontario',
@@ -226,7 +226,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'What does title insurance cover in Ontario? Owner vs. lender policies, covered risks, cost, and why every Ontario home buyer should have it. Key Step Legal explains.',
     category: 'Real Estate',
-    publishedDate: '2025-06-16',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'non-canadians-buying-property-ontario',
@@ -234,7 +234,7 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'Can non-Canadians buy property in Ontario? Navigate the Prohibition on the Purchase of Residential Property Act, foreign buyer rules, and your legal options in 2025.',
     category: 'Real Estate',
-    publishedDate: '2025-07-01',
+    publishedDate: '2026-12-01',
   },
   {
     slug: 'deposit-deal-falls-through-ontario',
@@ -242,6 +242,6 @@ export const ARTICLE_SEO: ArticleSEO[] = [
     description:
       'If your Ontario real estate deal collapses, what happens to your deposit? Learn the rules around deposit return, conditional offers, and buyer protection in Ontario.',
     category: 'Real Estate',
-    publishedDate: '2025-07-15',
+    publishedDate: '2026-12-01',
   },
 ]

@@ -73,7 +73,7 @@ export default function ArticlePage({ meta, sections }: ArticlePageProps) {
             >
               <span className="ap-byline">By Fernanda Welzel</span>
               <span className="ap-byline-dot" />
-              <span className="ap-byline">Published May 1, 2026</span>
+              <span className="ap-byline">Published December 1, 2026</span>
             </motion.div>
           </motion.div>
         </div>
