@@ -7,3 +7,19 @@
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# keysteplegal.com is a defensive registration. Netlify serves domain aliases
+# as-is (only www <-> primary is auto-redirected), so send every .com request
+# to the same path on the primary .ca domain. force = true: redirect even when
+# the path exists, otherwise Next.js pages would be served on .com.
+[[redirects]]
+  from = "https://keysteplegal.com/*"
+  to = "https://keysteplegal.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.keysteplegal.com/*"
+  to = "https://keysteplegal.ca/:splat"
+  status = 301
+  force = true

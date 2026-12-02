@@ -1,9 +1,9 @@
 import { FIRM } from './firm'
 
 // ─── Site-wide constants ────────────────────────────────────────────────────
-// Staging on Netlify until keysteplegal.ca is connected; then change this one line.
+// Live domain. .com and www hosts 301 here via Netlify domain aliases.
 // Canonical URLs, Open Graph, JSON-LD, sitemap and robots all derive from it.
-export const SITE_URL = 'https://keysteplegal.netlify.app'
+export const SITE_URL = 'https://keysteplegal.ca'
 // Raster on purpose: LinkedIn, Facebook and WhatsApp previews (and Google's
 // logo guidelines) don't support SVG.
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-image.png` // 1200×630 share card
