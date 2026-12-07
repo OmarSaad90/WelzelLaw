@@ -35,7 +35,16 @@ export const metadata: Metadata = {
   description: PAGE_SEO.home.description,
   authors: [{ name: `Fernanda Welzel, ${FIRM_NAME}` }],
   robots: { index: true, follow: true },
-  icons: { icon: '/favicon.svg' },
+  // Google Search favicons need a crawlable raster icon sized in multiples
+  // of 48px; the SVG alone left a grey globe in search results.
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    apple: '/apple-touch-icon.png',
+  },
   openGraph: {
     siteName: FIRM_NAME,
     type: 'website',
