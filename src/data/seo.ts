@@ -23,43 +23,43 @@ export const PAGE_SEO: Record<string, PageSEO> = {
   home: {
     title: 'Key Step Legal | Corporate & Real Estate Lawyer, Kitchener',
     description:
-      'Boutique law firm in Kitchener, Ontario. Expert corporate law, real estate closings, business contracts, and fractional general counsel for Ontario entrepreneurs and investors. Book a free discovery call.',
+      'Boutique law firm in Kitchener, Ontario. Corporate law, real estate closings and fractional general counsel. Book a free 15-minute call.',
     canonical: '/',
   },
   about: {
     title: 'About Fernanda Welzel | Corporate Lawyer Kitchener Ontario',
     description:
-      'Meet Fernanda Welzel, founder of Key Step Legal. Partner-level corporate and real estate legal counsel for Ontario business owners and investors — without the big firm price tag.',
+      'Meet Fernanda Welzel, founder of Key Step Legal. Partner-level corporate and real estate counsel in Ontario, without the big firm price tag.',
     canonical: '/about',
   },
   businessLaw: {
     title: 'Business Lawyer Kitchener-Waterloo | Key Step Legal',
     description:
-      'Comprehensive business legal services in Kitchener, Ontario. Shareholder agreements, commercial contracts, incorporations, employment agreements, and commercial leases for Ontario entrepreneurs.',
+      'Business lawyer in Kitchener-Waterloo for incorporations, shareholder agreements, contracts, employment agreements and commercial leases.',
     canonical: '/business-law',
   },
   fgc: {
     title: 'Fractional General Counsel Ontario | Key Step Legal',
     description:
-      'Fractional General Counsel for growing Ontario businesses. Executive-level legal oversight at a fixed monthly fee — without the cost of a full-time hire. Key Step Legal serves startups and SMBs across Ontario.',
+      'Fractional General Counsel for growing Ontario businesses. Executive-level legal oversight at a fixed monthly fee, without a full-time hire.',
     canonical: '/fractional-general-counsel',
   },
   realEstate: {
     title: 'Real Estate Lawyer Kitchener-Waterloo | Key Step Legal',
     description:
-      'Real estate closing lawyer in Kitchener, Ontario. Residential purchases and sales, title insurance, land transfer tax, and commercial leasing. Serving Ontario buyers, sellers, and investors.',
+      'Real estate closing lawyer in Kitchener, Ontario. Home purchases and sales, title insurance, land transfer tax and commercial leasing.',
     canonical: '/real-estate-law',
   },
   insights: {
     title: 'Ontario Business & Real Estate Law Insights | Key Step Legal',
     description:
-      'Expert legal articles on Ontario corporate law, real estate transactions, small business strategy, and fractional general counsel. Practical guidance for Ontario entrepreneurs.',
+      'Practical legal articles on Ontario corporate law, real estate, small business and fractional general counsel, written for business owners.',
     canonical: '/insights',
   },
   contact: {
     title: 'Contact Key Step Legal | Free Consultation, Kitchener',
     description:
-      `Book a free 15-minute discovery call with Key Step Legal. Corporate and real estate legal services in Kitchener, Ontario. Call ${FIRM.phoneDisplay} or send a message today.`,
+      `Book a free 15-minute call with Key Step Legal, a corporate and real estate law firm in Kitchener, Ontario. Call ${FIRM.phoneDisplay} or send a message.`,
     canonical: '/contact',
   },
   privacy: {

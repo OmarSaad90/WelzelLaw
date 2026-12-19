@@ -214,7 +214,7 @@ export default function Hero() {
         <div className="plants-split-image">
           <MotionImage
             src={heroPlants}
-            alt=""
+            alt="Seedlings at four stages of growth"
             aria-hidden="true"
             sizes="(max-width: 768px) 100vw, 50vw"
             initial={{ opacity: 0, scale: 1.04 }}

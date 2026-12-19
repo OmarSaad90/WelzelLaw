@@ -177,7 +177,7 @@ function ServiceCard({
         <Image
           src={iconSrc}
           sizes="60px"
-          alt=""
+          alt={`${title} icon`}
           aria-hidden="true"
           style={{
             width: '60px',
@@ -224,6 +224,7 @@ function ServiceCard({
         }}
       >
         Learn More
+        <span className="visually-hidden"> about {title}</span>
         <span className="learn-more-arrow" style={{ fontSize: '1.1em' }}>→</span>
       </Link>
     </motion.article>

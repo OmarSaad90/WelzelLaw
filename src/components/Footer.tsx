@@ -65,7 +65,7 @@ export default function Footer() {
         {/* Toronto skyline background image */}
         <Image
           src={skylineImg}
-          alt=""
+          alt="Canadian city skyline with the national flag"
           aria-hidden="true"
           fill
           sizes="100vw"
