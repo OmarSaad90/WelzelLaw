@@ -50,6 +50,12 @@ export const PAGE_SEO: Record<string, PageSEO> = {
       'Real estate closing lawyer in Kitchener, Ontario. Home purchases and sales, title insurance, land transfer tax and commercial leasing.',
     canonical: '/real-estate-law',
   },
+  serviceFees: {
+    title: 'Legal Service Fees, Kitchener Ontario | Key Step Legal',
+    description:
+      'Service fees at Key Step Legal in Kitchener, Ontario: general counsel plans, contracts, incorporation, commercial leases and home closings.',
+    canonical: '/service-fees',
+  },
   insights: {
     title: 'Ontario Business & Real Estate Law Insights | Key Step Legal',
     description:

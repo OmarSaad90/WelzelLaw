@@ -16,6 +16,16 @@ const PRACTICE_AREAS = [
   { label: 'Real Estate Law', href: '/real-estate-law' },
 ]
 
+const LINKS_AFTER_PRACTICE = [
+  { label: 'Service Fees', href: '/service-fees' },
+  { label: 'Insights', href: '/insights' },
+  { label: 'Subscribe', href: '/insights#subscribe' },
+  { label: 'Contact', href: '/contact' },
+]
+
+// Keep in step with the .desktop-nav / .hamburger media queries in index.css
+const MOBILE_NAV_MAX_WIDTH = 1000
+
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -39,7 +49,7 @@ export default function Navbar() {
 
   useEffect(() => {
     const onResize = () => {
-      if (window.innerWidth > 960) setMobileOpen(false)
+      if (window.innerWidth > MOBILE_NAV_MAX_WIDTH) setMobileOpen(false)
     }
     window.addEventListener('resize', onResize)
     return () => window.removeEventListener('resize', onResize)
@@ -154,9 +164,9 @@ export default function Navbar() {
             </AnimatePresence>
           </div>
 
-          <Link href="/insights" className="nav-link" style={navLinkStyle()}>Insights</Link>
-          <Link href="/insights#subscribe" className="nav-link" style={navLinkStyle()}>Subscribe</Link>
-          <Link href="/contact" className="nav-link" style={navLinkStyle()}>Contact</Link>
+          {LINKS_AFTER_PRACTICE.map((item) => (
+            <Link key={item.href} href={item.href} className="nav-link" style={navLinkStyle()}>{item.label}</Link>
+          ))}
 
           <MagneticButton>
             <motion.a
@@ -276,9 +286,9 @@ export default function Navbar() {
                 </AnimatePresence>
               </div>
 
-              {['Insights', 'Subscribe', 'Contact'].map((label) => (
-                <Link key={label}
-                  href={label === 'Subscribe' ? '/insights#subscribe' : `/${label.toLowerCase()}`}
+              {LINKS_AFTER_PRACTICE.map(({ label, href }) => (
+                <Link key={href}
+                  href={href}
                   onClick={() => setMobileOpen(false)}
                   style={{ ...mobileLinkStyle, borderBottom: '1px solid var(--color-border)' }}>
                   {label}

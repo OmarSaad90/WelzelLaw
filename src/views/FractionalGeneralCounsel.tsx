@@ -1,5 +1,6 @@
 'use client'
 
+import type { ReactNode } from 'react'
 import Image, { type StaticImageData } from 'next/image'
 import Link from 'next/link'
 import MotionLink from '../components/MotionLink'
@@ -41,6 +42,7 @@ interface ServiceItem {
   title: string
   body: string
   bullets: string[]
+  note?: ReactNode
   img: StaticImageData
   alt: string
 }
@@ -107,16 +109,21 @@ const EMPLOYMENT: ServiceItem = {
 }
 
 const MERGERS: ServiceItem = {
-  title: 'Mergers, Acquisitions & Financing',
-  body: 'Transactions are moments of maximum leverage and maximum risk. We keep the legal side disciplined so the deal closes the way it was meant to.',
+  title: 'M&A Support and Integration',
+  body: 'When your company is buying or selling a business and another lawyer is handling the transaction, we support your team from the inside. We keep the work organized before closing and help bring the businesses together afterward.',
   bullets: [
-    'Supporting due diligence on transactions',
-    'Reviewing and negotiating term sheets and LOIs',
-    'Coordinating with external counsel on complex deals',
-    'Managing legal aspects of business sales or acquisitions',
+    'Coordinating with the external lawyers handling the deal',
+    'Gathering company records and answering due diligence requests',
+    'Supporting post-closing integration, including contracts and policies',
   ],
+  note: (
+    <>
+      <strong>Please note:</strong> Acting as your lawyer on the purchase or sale of a business is not part of our Fractional General Counsel plans. This includes negotiating the deal, conducting legal due diligence, drafting the transaction documents and closing. We offer this as a separate service with its own quote.{' '}
+      <Link href="/service-fees" className="sf-inline-link">See our Service Fees</Link>
+    </>
+  ),
   img: mergersImg,
-  alt: 'Mergers Acquisitions and Financing',
+  alt: 'M&A Support and Integration',
 }
 
 const COMMERCIAL_RE: ServiceItem = {
@@ -501,6 +508,7 @@ function FgcPairRow({ items }: { items: [ServiceItem, ServiceItem] }) {
                 </li>
               ))}
             </ul>
+            {svc.note && <p className="fgc-svc-note">{svc.note}</p>}
             <a href={FIRM.calendlyUrl} target="_blank" rel="noopener noreferrer" className="about-svc-cta">Request a Consult</a>
           </div>
         </motion.div>

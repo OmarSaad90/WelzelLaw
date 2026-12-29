@@ -5,7 +5,7 @@ import { ARTICLE_SEO, SITE_URL } from '@/data/seo'
 // domains or adding an article updates the sitemap automatically.
 // (Replaces the hand-maintained public/sitemap.xml.)
 
-const PAGES_LAST_MODIFIED = '2026-11-12'
+const PAGES_LAST_MODIFIED = '2026-12-28'
 
 type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]['changeFrequency']>
 
@@ -15,6 +15,7 @@ const PAGES: { path: string; changeFrequency: ChangeFrequency; priority: number 
   { path: '/business-law',               changeFrequency: 'monthly', priority: 0.9 },
   { path: '/fractional-general-counsel', changeFrequency: 'monthly', priority: 0.9 },
   { path: '/real-estate-law',            changeFrequency: 'monthly', priority: 0.9 },
+  { path: '/service-fees',               changeFrequency: 'monthly', priority: 0.9 },
   { path: '/insights',                   changeFrequency: 'weekly',  priority: 0.8 },
   { path: '/contact',                    changeFrequency: 'monthly', priority: 0.8 },
   // Privacy/Terms are noindex, so they stay out of the sitemap.
